@@ -50,7 +50,7 @@ This project was developed as part of a Python programming challenge using only 
 
 This program includes a unique personalized logic:
 
-1. User enters last two digits of their registration number.
+1. regno is initialised to last 2 digits of the registration number.
 2. Sum of those digits is calculated.
 3. For each valid mark:
    - Remainder of mark with digit sum is found.
